@@ -1,4 +1,4 @@
-package nexobar.com.example.nexorestobar;
+package nexobar.com.example.nexorestobar.controller;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;

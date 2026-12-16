@@ -81,7 +81,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                nexobar.com.example.nexorestobar/nexobar.com.example.nexorestobar.HelloApplication
+                                nexobar.com.example.nexorestobar/HelloApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
