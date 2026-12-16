@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" prefWidth="520" prefHeight="420"
+      xmlns="http://javafx.com/javafx/8.0.171"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="nexobar.com.example.nexorestobar.controller.ReciboController"
+      style="-fx-background-color: #16120f;">
+    <padding>
+        <Insets top="14" right="14" bottom="14" left="14"/>
+    </padding>
+
+    <VBox spacing="4" style="-fx-background-color: #221b16; -fx-padding: 10; -fx-background-radius: 6; -fx-border-color: #4a3726; -fx-border-radius: 6;">
+        <Label text="Recibo de Comanda — Nexo Restobar" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #fbbf24;"/>
+        <Label fx:id="lblFechaHoy" text="Fecha: --/--/----" style="-fx-text-fill: #e7ddd0;"/>
+        <Label fx:id="lblComandaRecibo" text="Comanda: -" style="-fx-text-fill: #d6c7b2;"/>
+    </VBox>
+
+    <TableView fx:id="tablaRecibo" VBox.vgrow="ALWAYS"
+               style="-fx-background-color: #1c1613; -fx-border-color: #3a2b1d; -fx-border-radius: 4; -fx-background-radius: 4;">
+        <columns>
+            <TableColumn fx:id="colReciboItem" text="Ítem" prefWidth="180"/>
+            <TableColumn fx:id="colReciboCant" text="Cant." prefWidth="60"/>
+            <TableColumn fx:id="colReciboSubtotal" text="Subtotal" prefWidth="95"/>
+            <TableColumn fx:id="colReciboDetalle" text="Detalle" prefWidth="145"/>
+        </columns>
+    </TableView>
+
+    <HBox alignment="CENTER_RIGHT" spacing="12" style="-fx-padding: 6 4 0 4;">
+        <Label fx:id="lblTotalRecibo" text="Total a pagar: $0" style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #fbbf24;"/>
+        <Button text="Cerrar" onAction="#onCerrar"
+                style="-fx-background-color: #d97706; -fx-text-fill: #12100e; -fx-font-weight: bold; -fx-background-radius: 4; -fx-cursor: hand;"/>
+    </HBox>
+</VBox>
