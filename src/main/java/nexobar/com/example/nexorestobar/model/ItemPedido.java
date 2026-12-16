@@ -2,10 +2,10 @@ package nexobar.com.example.nexorestobar.model;
 
 import java.time.LocalDate;
 
-public abstract class EstadoItem implements IGestion {
+public abstract class ItemPedido implements IGestion {
     protected String idpedido;
-    protected String NumeroComanda;
-    protected LocalDate Fecha;
+    protected String numeroComanda;
+    protected LocalDate fecha;
     protected String nombre;
     protected int precioBase;
     protected int cantidad;
@@ -90,5 +90,5 @@ public abstract class EstadoItem implements IGestion {
                 ", estado='" + estado + '\'' +
                 '}';
     }
-    public abstract int calcularsubtotal();
+    public abstract int calcularSubtotal();
 }
