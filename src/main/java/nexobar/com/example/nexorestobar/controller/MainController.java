@@ -233,7 +233,7 @@ public class MainController {
     @FXML
     private void onAbrirRecibo() {
         try {
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/nexobar/com/example/nexorestobar/recibo-view.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/nexobar/com/example/nexorestobar/recibo.fxml"));
             Parent root = loader.load();
 
             ReciboController reciboController = loader.getController();
